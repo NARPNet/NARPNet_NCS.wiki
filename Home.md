@@ -1,4 +1,4 @@
-*[Nivigate this wiki with the page list, which might be on the right, or might
+*[Nevigate this wiki with the page list, which might be on the right, or might
 be below on mobile devices.]*
 
 These macros are intended to make it as simple as practical for NCS's to run the
