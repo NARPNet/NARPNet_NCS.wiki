@@ -16,3 +16,5 @@ Also, the NARPNet NCS macros are more tailored to having a team of NCS operators
 rather than a single operator.
 
 See the other pages for info about the various files, installation and usage.
+
+There are even [Video Instructions](https://github.com/NARPNet/NARPNet_NCS/wiki/5.-Video-Instructions).
